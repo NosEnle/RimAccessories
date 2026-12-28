@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RA_Active>使用中</RA_Active>
+  <RA_AllLayers>全部装备层</RA_AllLayers>
+  <RA_AllMods>全部模组</RA_AllMods>
+  <RA_AllRegions>全部部位</RA_AllRegions>
+  <RA_AppendKeepOriginalCoverage>追加 · 同时占用原有区域</RA_AppendKeepOriginalCoverage>
+  <RA_ApplySuggested>应用推荐</RA_ApplySuggested>
+  <RA_ApplySuggestionsToUnchangedFilteredGear>将推荐应用到筛选范围内的未修改装备？已选中时只处理选中项。</RA_ApplySuggestionsToUnchangedFilteredGear>
+  <RA_BodyPart>关联部位</RA_BodyPart>
+  <RA_CategoryName>分类名称</RA_CategoryName>
+  <RA_CellSize>方格尺寸</RA_CellSize>
+  <RA_ChildLimit>下级限制部位</RA_ChildLimit>
+  <RA_ChooseAtLeastOneSlot>请选择至少一个槽位</RA_ChooseAtLeastOneSlot>
+  <RA_ChooseGear>选择装备</RA_ChooseGear>
+  <RA_ChooseScanGearInTheMod>请在模组设置中点击「检测装备」。</RA_ChooseScanGearInTheMod>
+  <RA_Clear>清空筛选</RA_Clear>
+  <RA_ClearForced>解除强制</RA_ClearForced>
+  <RA_ClearPicks>清空选择</RA_ClearPicks>
+  <RA_Configured>已修改</RA_Configured>
+  <RA_Copy>复制</RA_Copy>
+  <RA_CopyLimit>重复上限</RA_CopyLimit>
+  <RA_CopyLimit0NoAdditionalLimit>相同装备上限（0 为不额外限制）</RA_CopyLimit0NoAdditionalLimit>
+  <RA_DefaultLimbCount>默认部位数量</RA_DefaultLimbCount>
+  <RA_Delete>删除</RA_Delete>
+  <RA_DeleteProfile>删除方案？</RA_DeleteProfile>
+  <RA_DeleteSlotAffectedGear>· 删除此分类？关联装备数</RA_DeleteSlotAffectedGear>
+  <RA_Deselect>取消选中</RA_Deselect>
+  <RA_Drop>丢到地面</RA_Drop>
+  <RA_Duplicate>复制当前</RA_Duplicate>
+  <RA_Edit>编辑</RA_Edit>
+  <RA_EditSelected>编辑已选</RA_EditSelected>
+  <RA_ExcessOrConflict>超额或冲突</RA_ExcessOrConflict>
+  <RA_Export>导出当前</RA_Export>
+  <RA_Exported>已导出</RA_Exported>
+  <RA_ForceWear>强制穿戴</RA_ForceWear>
+  <RA_Forced>强制穿戴</RA_Forced>
+  <RA_Gear>装备管理</RA_Gear>
+  <RA_GearFound>已检测装备</RA_GearFound>
+  <RA_Global>全局设置</RA_Global>
+  <RA_GlobalCapacity>全局容量上限</RA_GlobalCapacity>
+  <RA_GreenConfiguredBlueSuggested>绿色为已配置，蓝色为待确认推荐</RA_GreenConfiguredBlueSuggested>
+  <RA_ImportAndSwitchToANew>导入并切换至新方案？</RA_ImportAndSwitchToANew>
+  <RA_ImportXml>导入 XML</RA_ImportXml>
+  <RA_IndependentInheritGlobal>独立配置 · 恢复继承</RA_IndependentInheritGlobal>
+  <RA_Information>详细信息</RA_Information>
+  <RA_InheritedEditSeparately>继承全局 · 独立编辑</RA_InheritedEditSeparately>
+  <RA_LinkedCost>关联占用</RA_LinkedCost>
+  <RA_Locked>已锁定</RA_Locked>
+  <RA_LockedOrCannotSafelyRemove>装备已锁定或无法安全卸下</RA_LockedOrCannotSafelyRemove>
+  <RA_Missing>残缺</RA_Missing>
+  <RA_MissingOriginalCoverage>原有覆盖部位缺失 ×</RA_MissingOriginalCoverage>
+  <RA_MissingPart>肢体残缺</RA_MissingPart>
+  <RA_MoveToInventory>卸入背包</RA_MoveToInventory>
+  <RA_NameDefname>名称 / defName</RA_NameDefname>
+  <RA_NameMissingOrAlreadyInUse>名称不能为空或重复</RA_NameMissingOrAlreadyInUse>
+  <RA_New>新建</RA_New>
+  <RA_NewProfile>新建方案</RA_NewProfile>
+  <RA_NewSlot>＋ 新建分类</RA_NewSlot>
+  <RA_NoChoicesAvailable>没有可选项</RA_NoChoicesAvailable>
+  <RA_NoSuggestionsInThisSelection>当前范围没有推荐</RA_NoSuggestionsInThisSelection>
+  <RA_None>无</RA_None>
+  <RA_Ok>确定</RA_Ok>
+  <RA_Original>未修改</RA_Original>
+  <RA_OriginalCoverageConflict>原有覆盖冲突 ×</RA_OriginalCoverageConflict>
+  <RA_OtherGear>其他配件</RA_OtherGear>
+  <RA_PanelWidth>面板宽度</RA_PanelWidth>
+  <RA_Parts>部位数量</RA_Parts>
+  <RA_Paste>粘贴</RA_Paste>
+  <RA_PasteInto>粘贴到</RA_PasteInto>
+  <RA_PerPart>单体数量</RA_PerPart>
+  <RA_ProfileError>配置操作失败 ·</RA_ProfileError>
+  <RA_ProfileName>方案名称</RA_ProfileName>
+  <RA_Profiles>配置方案</RA_Profiles>
+  <RA_FreeWeapon>武器 · 不占槽，不与腰部配件互斥</RA_FreeWeapon>
+  <RA_UseOriginal>沿用原规则</RA_UseOriginal>
+  <RA_UseDefault>使用默认推荐</RA_UseDefault>
+  <RA_ConfirmDefault>将选中且有推荐的装备分别改为各自的默认规则？这会替换这些装备已保存的设置和本次未保存的修改。</RA_ConfirmDefault>
+  <RA_Races>种族设置</RA_Races>
+  <RA_Rename>重命名</RA_Rename>
+  <RA_ReplaceSettingsForSelection>批量覆盖所选装备 ×</RA_ReplaceSettingsForSelection>
+  <RA_ReplaceUseTheSlotsBelowInstead>替代 · 用下列槽位替代原有占用</RA_ReplaceUseTheSlotsBelowInstead>
+  <RA_ResetPresetValues>重置预设数值</RA_ResetPresetValues>
+  <RA_ResetSelected>恢复已选</RA_ResetSelected>
+  <RA_ResetTheBuiltInSlotAmounts>恢复内置槽位的初始数量？</RA_ResetTheBuiltInSlotAmounts>
+  <RA_RestoreOriginalRules>恢复原有穿戴规则？</RA_RestoreOriginalRules>
+  <RA_RestorePresets>补回内置分类</RA_RestorePresets>
+  <RA_Rimaccessories>边缘饰品</RA_Rimaccessories>
+  <RA_SaveRule>保存占用</RA_SaveRule>
+  <RA_SaveSlot>保存分类</RA_SaveSlot>
+  <RA_ScanGear>检测装备</RA_ScanGear>
+  <RA_ScanGearToBeginRescanningKeeps>点击「检测装备」建立目录。重新检测会保留手动配置。</RA_ScanGearToBeginRescanningKeeps>
+  <RA_SelectFiltered>全选筛选结果</RA_SelectFiltered>
+  <RA_SharedAcrossSavesPutSharedXml>方案由所有存档共用。将分享文件放入上面的目录后导入。</RA_SharedAcrossSavesPutSharedXml>
+  <RA_Slot>分类</RA_Slot>
+  <RA_SlotLimit>槽位上限</RA_SlotLimit>
+  <RA_SlotOrCopyLimitReached>槽位或重复数量已达上限</RA_SlotOrCopyLimitReached>
+  <RA_Slots>槽位管理</RA_Slots>
+  <RA_SlotsPerItemSetTo0>每件消耗的槽位数 · 0 表示不占用</RA_SlotsPerItemSetTo0>
+  <RA_SlotsPerLimb>每个部位的槽位数</RA_SlotsPerLimb>
+  <RA_Switch>切换</RA_Switch>
+  <RA_SwitchProfiles>切换方案？</RA_SwitchProfiles>
+  <RA_Tainted>死人衣物</RA_Tainted>
+  <RA_Total>总计</RA_Total>
+  <RA_TotalSlots>槽位总数</RA_TotalSlots>
+  <RA_Universal>通用槽位</RA_Universal>
+  <RA_UseArrowsToReorder>上下移动可调整面板顺序</RA_UseArrowsToReorder>
+  <RA_NeckAdded>新增颈部装备</RA_NeckAdded>
+  <RA_WelcomeTitle>设置边缘饰品</RA_WelcomeTitle>
+  <RA_WelcomeStart>请在游戏菜单中打开「模组设置 → RimAccessories-边缘饰品 → 装备管理」，点击「检测装备」，查找当前启用模组中的配件。</RA_WelcomeStart>
+  <RA_WelcomeRules>只覆盖颈部且判断为颈饰的物品会自动归类。其他装备可勾选后点击「应用推荐」，也可以点「编辑」自行指定占用。每类默认只有一格。想调整槽位数量，请进入「槽位管理」或「种族设置」。</RA_WelcomeRules>
+  <RA_WelcomeFinish>选中殖民者，打开「装备」页，就能在右侧看到饰品面板。增减模组后，请重新检测装备。你已有的自定义规则会保留。</RA_WelcomeFinish>
+  <RA_Unavailable>无法穿戴或无法到达这件装备。</RA_Unavailable>
+  <RA_OnGround>地面</RA_OnGround>
+  <RA_Stock>查库存</RA_Stock>
+  <RA_ColonyStock>殖民地库存</RA_ColonyStock>
+  <RA_StockSearch>搜索装备名称、defName 或存储区</RA_StockSearch>
+  <RA_Refresh>刷新</RA_Refresh>
+  <RA_StockEmpty>没有找到符合条件的装备。</RA_StockEmpty>
+  <RA_WithdrawFirst>请先取出</RA_WithdrawFirst>
+  <RA_Wear>穿戴</RA_Wear>
+  <RA_NoCoverage>未标明覆盖部位</RA_NoCoverage>
+</LanguageData>
