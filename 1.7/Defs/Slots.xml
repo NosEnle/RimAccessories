@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RimAccessories.SlotDef><defName>RA_Ring</defName><label>ring</label><part>Hand</part><child>Finger</child><units>1</units><limbs>1</limbs></RimAccessories.SlotDef>
+  <RimAccessories.SlotDef><defName>RA_Wrist</defName><label>bracelet</label><part>Arm</part><units>1</units><limbs>1</limbs></RimAccessories.SlotDef>
+  <RimAccessories.SlotDef><defName>RA_Ear</defName><label>earring</label><part>Ear</part><units>1</units><limbs>1</limbs></RimAccessories.SlotDef>
+  <RimAccessories.SlotDef><defName>RA_Head</defName><label>head accessory</label><part>Head</part><units>1</units><limbs>1</limbs></RimAccessories.SlotDef>
+  <RimAccessories.SlotDef><defName>RA_Neck</defName><label>neck</label><part>Neck</part><units>1</units><limbs>1</limbs></RimAccessories.SlotDef>
+  <RimAccessories.SlotDef><defName>RA_Face</defName><label>face accessory</label><part>Head</part><units>1</units><limbs>1</limbs></RimAccessories.SlotDef>
+  <RimAccessories.SlotDef><defName>RA_Belt</defName><label>belt</label><part>Waist</part><units>1</units><limbs>1</limbs></RimAccessories.SlotDef>
+  <RimAccessories.SlotDef><defName>RA_Pack</defName><label>backpack</label><part>Torso</part><units>1</units><limbs>1</limbs></RimAccessories.SlotDef>
+  <RimAccessories.SlotDef><defName>RA_Shield</defName><label>shield</label><part>Hand</part><units>1</units><limbs>1</limbs></RimAccessories.SlotDef>
+</Defs>
