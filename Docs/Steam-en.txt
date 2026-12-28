@@ -1,0 +1,40 @@
+[h1]RimAccessories-边缘饰品[/h1]
+[b]This is my first mod.[/b] I designed the features and equipment rules and used OpenAI Codex to help write the code, tests, and documentation in English and Chinese. If you run into an equipment conflict or a compatibility issue, I’d love to hear about it.
+
+Why did a second ring replace the first? Which item took the space your backpack needed?
+
+Open a pawn’s Gear tab to see a separate accessory panel on its right. Expand a category to inspect the items, free spaces and slots lost to injuries. Other gear is grouped by actual body coverage.
+
+[h2]Getting started[/h2]
+A setup letter arrives once when you first enter a new or existing game. The reminder is shared across saves.
+[list]
+[*]Requires RimWorld 1.7 and Harmony. Load Harmony first. Back up your save before trying this beta.
+[*]Go to Mod settings → RimAccessories → Gear and click [b]Scan gear[/b].
+[*]Search for a familiar accessory. Review suggestions in blue. Select the item and click Apply suggested, or choose Edit to set the costs yourself. With no selection, suggestions apply to eligible items in the current filter.
+[*]Open a pawn’s Gear tab. Click an empty cell to choose available apparel on the map. Click an item to inspect, force, remove or drop it. Scan again after changing your mod list. Your rules are retained.
+[/list]
+
+[h2]Find stored accessories[/h2]
+Click Stock to search current-map stockpiles, shelves, outfit stands and supported containers by item, defName or area. Filter by any covered region. Multi-region equipment appears once. The slot picker includes loose items. Withdraw gear from Magic Storage before wearing it.
+
+[h2]Choose what fits[/h2]
+Suggestions use item names, apparel layers and body coverage. Scan gear to see default recommendations in your current profile. Rescanning and applying suggestions preserve custom rules. Kiiro darts and throwing knives can be worn together with waist accessories without spending slots.
+
+Start with rings, bracelets, earrings, head accessories, neckwear, face accessories, belts, backpacks and shields. Each category starts with one slot. Add universal slots or tie them to body parts. Edit global amounts, copy them to a race and adjust that race independently.
+
+At three rings per hand, losing one finger still leaves room for six rings. Losing a hand cuts the total to three. Prosthetics and regeneration restore capacity. You or the existing apparel policy can equip items again.
+
+[b]Append[/b] keeps the original coverage checks and adds slot costs. [b]Replace[/b] uses your slot costs in place of the original coverage. A backpack could take both a backpack slot and a custom shoulder slot. Unedited items keep their normal rules. Race restrictions still apply.
+
+Excess items keep their effects until removed. Once a managed pawn can act freely, the newest eligible item goes into inventory first. It is later placed nearby for hauling. Locked and forced items are protected. You will get a warning if none can be removed.
+
+[h2]Scope and compatibility[/h2]
+[list]
+[*]English and Simplified Chinese. Save separate profiles for different mod lists and share them as XML.
+[*]For humanlike pawns and layered apparel. Scan gear recognizes neckwear across layers when it covers only the neck. Saved settings take priority. Any other item using Overhead, Shell, OnSkin or Middle is excluded, including mixed layers. Other layers can still supply head accessories.
+[*]No new apparel, ordinary handheld weapons, animal or mechanoid support.
+[*]Mods replacing Gear, wear jobs or anatomy may need integration. Review suggestions before applying them.
+[/list]
+
+[h2]Reporting a problem[/h2]
+Include game and mod versions, the item defName, steps to reproduce and relevant log lines. For layout issues, include a screenshot, resolution and UI scale. Remove personal details before sharing.
