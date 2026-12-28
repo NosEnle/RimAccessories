@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Copy into your integration mod and replace the example names. -->
+  <RimAccessories.SlotDef>
+    <defName>Example_Charm</defName>
+    <label>charm</label>
+    <units>2</units>
+  </RimAccessories.SlotDef>
+  <RimAccessories.MappingDef>
+    <defName>Example_CharmBeltRule</defName>
+    <item>Example_CharmBelt</item>
+    <append>true</append>
+    <limit>1</limit>
+    <priority>10</priority>
+    <costs>
+      <li><slot>RA_Belt</slot><count>1</count></li>
+      <li><slot>Example_Charm</slot><count>1</count></li>
+    </costs>
+  </RimAccessories.MappingDef>
+  <RimAccessories.RaceSlotDef>
+    <defName>Example_CharmCapacity</defName>
+    <race>Example_Race</race>
+    <slot>Example_Charm</slot>
+    <units>3</units>
+    <limbs>1</limbs>
+  </RimAccessories.RaceSlotDef>
+</Defs>
