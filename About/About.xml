@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RimAccessories-边缘饰品</name>
+  <author>RimAccessories Contributors</author>
+  <packageId>rimaccessories.core</packageId>
+  <modVersion>0.1.6</modVersion>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <description>Independent accessory panel and configurable equipment slots. First open Mod settings → RimAccessories → Scan gear.
+独立的饰品面板与可配置装备槽。首次使用请在模组设置中点击「检测装备」，核对后应用推荐或自行配置。测试版，请先备份存档。
+
+这是我制作的第一个模组，使用 OpenAI Codex 辅助编写代码、测试和文档。
+This is my first mod. I used OpenAI Codex to help write the code, tests, and documentation.</description>
+  <modDependencies><li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl></li></modDependencies>
+  <loadAfter><li>brrainz.harmony</li><li>ludeon.rimworld</li><li>erdelf.humanoidalienraces</li><li>sandy.rpgstyleinventory</li></loadAfter>
+</ModMetaData>
