@@ -10,6 +10,10 @@
 
 [English guide](#english) · [适配接口](Docs/Integration.md) · [测试与发布](Docs/Testing.md) · [更新记录](CHANGELOG.md)
 
+[我的 RimWorld 1.7 模组列表与加载顺序](Docs/ModList/README.md) · [原始 XML](Docs/ModList/1.7.xml)
+
+我自己编写了部分本地补丁。除本地项目、游戏本体和官方 DLC 外，其余模组可在 Steam 创意工坊订阅。列表仅供参考，使用边缘饰品无需安装整套模组。
+
 ## 开始使用
 
 首次进入新游戏或加载已有存档时，游戏会送达一封「设置边缘饰品」引导信。提示记录由同一份模组设置下的所有存档共用。旧版升级后会补发一次。信件不会自动扫描或修改装备。
@@ -94,6 +98,10 @@
 RimAccessories adds a separate panel next to a humanlike pawn’s Gear tab. Inspect slots, adjust capacity by race and body part, and decide which existing apparel uses each slot. No new items are required.
 
 **AI assistance**　I designed the features and equipment rules and used OpenAI Codex to help write the code, tests, and documentation in English and Chinese.
+
+[My RimWorld 1.7 mod list and load order](Docs/ModList/README.md) · [Original XML](Docs/ModList/1.7.xml)
+
+I wrote some local patches myself. Apart from local projects, RimWorld and official DLC, the other mods are available on the Steam Workshop. This list is for reference only. You do not need the full collection to use RimAccessories.
 
 On first entering a new or existing game, a one-time letter explains setup. The receipt is shared across saves and stays out of exported profiles.
 
