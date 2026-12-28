@@ -1,0 +1,14 @@
+About/PublishedFileId.txt
+.vs/
+.idea/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.pdb
+*.zip
+Tests/LocalFixture.tsv
+Tests/LocalProfile.xml
+*.log
+.DS_Store
+Thumbs.db
