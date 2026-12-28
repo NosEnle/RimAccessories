@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RA_Active>Active</RA_Active>
+  <RA_AllLayers>All layers</RA_AllLayers>
+  <RA_AllMods>All mods</RA_AllMods>
+  <RA_AllRegions>All regions</RA_AllRegions>
+  <RA_AppendKeepOriginalCoverage>Append · keep original coverage</RA_AppendKeepOriginalCoverage>
+  <RA_ApplySuggested>Apply suggested</RA_ApplySuggested>
+  <RA_ApplySuggestionsToUnchangedFilteredGear>Apply suggestions to unchanged filtered gear? With a selection, only selected rows are affected.</RA_ApplySuggestionsToUnchangedFilteredGear>
+  <RA_BodyPart>Body part</RA_BodyPart>
+  <RA_CategoryName>Category name</RA_CategoryName>
+  <RA_CellSize>Cell size</RA_CellSize>
+  <RA_ChildLimit>Child limit</RA_ChildLimit>
+  <RA_ChooseAtLeastOneSlot>Choose at least one slot</RA_ChooseAtLeastOneSlot>
+  <RA_ChooseGear>Choose gear</RA_ChooseGear>
+  <RA_ChooseScanGearInTheMod>Choose Scan gear in the mod settings first.</RA_ChooseScanGearInTheMod>
+  <RA_Clear>Clear</RA_Clear>
+  <RA_ClearForced>Clear forced</RA_ClearForced>
+  <RA_ClearPicks>Clear picks</RA_ClearPicks>
+  <RA_Configured>Configured</RA_Configured>
+  <RA_Copy>Copy</RA_Copy>
+  <RA_CopyLimit>Copy limit</RA_CopyLimit>
+  <RA_CopyLimit0NoAdditionalLimit>Copy limit (0 = no additional limit)</RA_CopyLimit0NoAdditionalLimit>
+  <RA_DefaultLimbCount>Default limb count</RA_DefaultLimbCount>
+  <RA_Delete>Delete</RA_Delete>
+  <RA_DeleteProfile>Delete profile?</RA_DeleteProfile>
+  <RA_DeleteSlotAffectedGear>· Delete slot? Affected gear</RA_DeleteSlotAffectedGear>
+  <RA_Deselect>Deselect</RA_Deselect>
+  <RA_Drop>Drop</RA_Drop>
+  <RA_Duplicate>Duplicate</RA_Duplicate>
+  <RA_Edit>Edit</RA_Edit>
+  <RA_EditSelected>Edit selected</RA_EditSelected>
+  <RA_ExcessOrConflict>Excess or conflict</RA_ExcessOrConflict>
+  <RA_Export>Export</RA_Export>
+  <RA_Exported>Exported</RA_Exported>
+  <RA_ForceWear>Force wear</RA_ForceWear>
+  <RA_Forced>Forced</RA_Forced>
+  <RA_Gear>Gear</RA_Gear>
+  <RA_GearFound>Gear found</RA_GearFound>
+  <RA_Global>Global</RA_Global>
+  <RA_GlobalCapacity>Global capacity</RA_GlobalCapacity>
+  <RA_GreenConfiguredBlueSuggested>Green = configured, blue = suggested</RA_GreenConfiguredBlueSuggested>
+  <RA_ImportAndSwitchToANew>Import and switch to a new profile?</RA_ImportAndSwitchToANew>
+  <RA_ImportXml>Import XML</RA_ImportXml>
+  <RA_IndependentInheritGlobal>Independent · inherit global</RA_IndependentInheritGlobal>
+  <RA_Information>Information</RA_Information>
+  <RA_InheritedEditSeparately>Inherited · edit separately</RA_InheritedEditSeparately>
+  <RA_LinkedCost>Linked cost</RA_LinkedCost>
+  <RA_Locked>Locked</RA_Locked>
+  <RA_LockedOrCannotSafelyRemove>Locked or cannot safely remove</RA_LockedOrCannotSafelyRemove>
+  <RA_Missing>Missing</RA_Missing>
+  <RA_MissingOriginalCoverage>Missing original coverage ×</RA_MissingOriginalCoverage>
+  <RA_MissingPart>Missing part</RA_MissingPart>
+  <RA_MoveToInventory>Move to inventory</RA_MoveToInventory>
+  <RA_NameDefname>Name / defName</RA_NameDefname>
+  <RA_NameMissingOrAlreadyInUse>Name missing or already in use</RA_NameMissingOrAlreadyInUse>
+  <RA_New>New</RA_New>
+  <RA_NewProfile>New profile</RA_NewProfile>
+  <RA_NewSlot>+ New slot</RA_NewSlot>
+  <RA_NoChoicesAvailable>No choices available</RA_NoChoicesAvailable>
+  <RA_NoSuggestionsInThisSelection>No suggestions in this selection</RA_NoSuggestionsInThisSelection>
+  <RA_None>None</RA_None>
+  <RA_Ok>OK</RA_Ok>
+  <RA_Original>Original</RA_Original>
+  <RA_OriginalCoverageConflict>Original coverage conflict ×</RA_OriginalCoverageConflict>
+  <RA_OtherGear>Other gear</RA_OtherGear>
+  <RA_PanelWidth>Panel width</RA_PanelWidth>
+  <RA_Parts>Parts</RA_Parts>
+  <RA_Paste>Paste</RA_Paste>
+  <RA_PasteInto>Paste into</RA_PasteInto>
+  <RA_PerPart>Per part</RA_PerPart>
+  <RA_ProfileError>Profile error ·</RA_ProfileError>
+  <RA_ProfileName>Profile name</RA_ProfileName>
+  <RA_Profiles>Profiles</RA_Profiles>
+  <RA_FreeWeapon>Weapon · no slot or waist conflict</RA_FreeWeapon>
+  <RA_UseOriginal>Use original rules</RA_UseOriginal>
+  <RA_UseDefault>Use default recommendation</RA_UseDefault>
+  <RA_ConfirmDefault>Replace the saved rules and unsaved edits for matching items with their respective defaults?</RA_ConfirmDefault>
+  <RA_Races>Races</RA_Races>
+  <RA_Rename>Rename</RA_Rename>
+  <RA_ReplaceSettingsForSelection>Replace settings for selection ×</RA_ReplaceSettingsForSelection>
+  <RA_ReplaceUseTheSlotsBelowInstead>Replace · use the slots below instead of original coverage</RA_ReplaceUseTheSlotsBelowInstead>
+  <RA_ResetPresetValues>Reset preset values</RA_ResetPresetValues>
+  <RA_ResetSelected>Reset selected</RA_ResetSelected>
+  <RA_ResetTheBuiltInSlotAmounts>Reset the built-in slot amounts?</RA_ResetTheBuiltInSlotAmounts>
+  <RA_RestoreOriginalRules>Restore original rules?</RA_RestoreOriginalRules>
+  <RA_RestorePresets>Restore presets</RA_RestorePresets>
+  <RA_Rimaccessories>RimAccessories</RA_Rimaccessories>
+  <RA_SaveRule>Save rule</RA_SaveRule>
+  <RA_SaveSlot>Save slot</RA_SaveSlot>
+  <RA_ScanGear>Scan gear</RA_ScanGear>
+  <RA_ScanGearToBeginRescanningKeeps>Scan gear to begin. Rescanning keeps your overrides.</RA_ScanGearToBeginRescanningKeeps>
+  <RA_SelectFiltered>Select filtered</RA_SelectFiltered>
+  <RA_SharedAcrossSavesPutSharedXml>Shared across saves. Put shared XML files in the folder above.</RA_SharedAcrossSavesPutSharedXml>
+  <RA_Slot>Slot</RA_Slot>
+  <RA_SlotLimit>Slot limit</RA_SlotLimit>
+  <RA_SlotOrCopyLimitReached>Slot or copy limit reached</RA_SlotOrCopyLimitReached>
+  <RA_Slots>Slots</RA_Slots>
+  <RA_SlotsPerItemSetTo0>Slots per item · set to 0 to remove a cost</RA_SlotsPerItemSetTo0>
+  <RA_SlotsPerLimb>Slots per limb</RA_SlotsPerLimb>
+  <RA_Switch>Switch</RA_Switch>
+  <RA_SwitchProfiles>Switch profiles?</RA_SwitchProfiles>
+  <RA_Tainted>Tainted</RA_Tainted>
+  <RA_Total>Total</RA_Total>
+  <RA_TotalSlots>Total slots</RA_TotalSlots>
+  <RA_Universal>Universal</RA_Universal>
+  <RA_UseArrowsToReorder>Use arrows to reorder</RA_UseArrowsToReorder>
+  <RA_NeckAdded>New neck assignments</RA_NeckAdded>
+  <RA_WelcomeTitle>Set up RimAccessories</RA_WelcomeTitle>
+  <RA_WelcomeStart>Open the game menu and go to Mod settings → RimAccessories-边缘饰品 → Gear. Click Scan gear to find apparel from your active mods.</RA_WelcomeStart>
+  <RA_WelcomeRules>Neckwear that covers just the neck is assigned automatically. For other items, select the ones you want and click Apply suggested or Edit. Each category starts with one slot. Use Slots and Races to adjust capacity.</RA_WelcomeRules>
+  <RA_WelcomeFinish>Select a colonist and open Gear to see the accessory panel on the right. After changing your mod list, scan again. Your custom rules will be kept.</RA_WelcomeFinish>
+  <RA_Unavailable>Cannot wear or reach this item.</RA_Unavailable>
+  <RA_OnGround>On the ground</RA_OnGround>
+  <RA_Stock>Stock</RA_Stock>
+  <RA_ColonyStock>Colony storage</RA_ColonyStock>
+  <RA_StockSearch>Item name, defName or storage area</RA_StockSearch>
+  <RA_Refresh>Refresh</RA_Refresh>
+  <RA_StockEmpty>No matching apparel found.</RA_StockEmpty>
+  <RA_WithdrawFirst>Withdraw first</RA_WithdrawFirst>
+  <RA_Wear>Wear</RA_Wear>
+  <RA_NoCoverage>Unspecified coverage</RA_NoCoverage>
+</LanguageData>
