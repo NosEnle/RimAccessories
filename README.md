@@ -2,7 +2,7 @@
 
 <img src="About/Preview.png" alt="RimAccessories-边缘饰品" width="288" align="right">
 
-**RimWorld 1.7 · 0.1.6 Beta · [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077) · [MIT](LICENSE)**
+**RimWorld 1.7 · 0.1.7 Beta · [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077) · [MIT](LICENSE)**
 
 在人物「装备」页右侧查看配件。哪些格子被占用、还能戴几枚戒指、为什么某个槽位失效，都可以在这里查看。玩家可以为现有装备重设槽位，或继续沿用原有规则。
 
@@ -89,7 +89,8 @@
 ## 兼容边界
 
 - 支持人形角色的分层衣着。仅覆盖颈部的物品可以跨层识别。其余装备只要包含原版层 `Overhead`、`Shell`、`OnSkin`、`Middle` 之一就排除，按内部标识区分同名模组层。头饰预设用于其他层的配件。普通手持武器、动物及机械体不在范围内。
-- 容量与冲突检查适用于符合条件的人形角色。自动卸装限可管理人物，不主动改变敌人和访客生成。服装策略仍由原游戏或其他模组决定。
+- 自动穿戴遵循小人当前的原版服装方案。即使有空槽，方案禁用的装备、品质或耐久不符合要求的物品也不会自动穿戴。途中更改方案，已不符合条件的自动穿戴任务会停止。玩家仍可手动强制穿戴，槽位、重复数量和种族限制照常生效。
+- 容量与冲突检查适用于符合条件的人形角色。自动卸装限可管理人物，不主动改变敌人和访客生成。
 - 独立面板跟随装备页边界。完全替换装备页、穿戴流程或使用特殊身体结构的模组可能需要额外适配。右侧极窄时，会将可滚动的窄面板放在屏幕右缘，可能覆盖装备页一小部分。
 - 测试版。卸载前先备份，在模组启用时手动解除超出原规则的搭配并另存。关闭本模组后，游戏和其他模组会重新决定合法的穿戴组合。
 
@@ -127,6 +128,8 @@ All nine built-in categories start at one slot on one part. In **Slots**, create
 Excess gear remains effective until removed. A free, managed pawn moves the newest unprotected excess item to inventory first, then drops it nearby for hauling. Locked, forced and destroy-on-drop items are protected. Profiles are shared across saves. Exchange XML files through the folder shown under **Profiles**. Wearing order is saved per pawn.
 
 Scan gear assigns recognized neckwear covering only the neck in Append mode unless already configured, reset or mapped by another mod. Multi-region items still require review. Other apparel using Overhead, Shell, OnSkin or Middle is excluded. Other layers with similar translated labels can qualify. Ordinary weapons, animals and mechanoids are outside the scope. Replacement gear tabs and custom bodies may need integration. This beta has headless checks and still needs in-game testing with your mod list.
+
+Automatic wear follows the pawn’s current apparel policy, including quality, durability and special filters. Changing the policy can stop an automatic wear job already in progress. You can still force wear manually, subject to slot, copy and race restrictions.
 
 ## Build and contribute
 

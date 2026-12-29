@@ -1,5 +1,12 @@
 # 更新记录 / Changelog
 
+## 0.1.7 Beta
+
+- 已检测配件在自动穿戴时遵循穿戴者当前的原版服装方案。原版筛选器检查具体物品，包括品质、耐久和特殊筛选条件。
+- 途中切换或修改方案后，已不符合条件的自动穿戴任务会停止。手动强制穿戴保留原有槽位、数量和种族检查。
+
+Automatic wear now checks the wearer's current apparel policy for each detected accessory. An in-progress order stops if the item becomes ineligible. Manual force wear keeps the existing slot, copy and race restrictions.
+
 ## 0.1.6 Beta
 
 - 复核后的分类直接作为当前方案的默认建议，移除单独创建复核方案的入口。保留所有已有方案。

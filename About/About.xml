@@ -3,7 +3,7 @@
   <name>RimAccessories-边缘饰品</name>
   <author>RimAccessories Contributors</author>
   <packageId>rimaccessories.core</packageId>
-  <modVersion>0.1.6</modVersion>
+  <modVersion>0.1.7</modVersion>
   <supportedVersions><li>1.7</li></supportedVersions>
   <description>Independent accessory panel and configurable equipment slots. First open Mod settings → RimAccessories → Scan gear.
 独立的饰品面板与可配置装备槽。首次使用请在模组设置中点击「检测装备」，核对后应用推荐或自行配置。测试版，请先备份存档。

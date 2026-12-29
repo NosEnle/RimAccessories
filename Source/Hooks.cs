@@ -117,9 +117,15 @@ internal static class CapacityGate
 [HarmonyPatch(typeof(JobGiver_OptimizeApparel), "ApparelScoreGain")]
 internal static class PolicyGate
 {
+    // Use the same instance filter as TryGiveJob, including durability,
+    // quality and special filters. Never cache a pawn's current policy.
+    internal static bool Allows(Pawn p, Apparel item) =>
+        !Ready || item?.def == null || !Keys.ContainsKey(item.def) || !Human(p) ||
+        p.outfits?.CurrentApparelPolicy?.filter?.Allows(item) != false;
+
     static bool Prefix(Pawn __0, Apparel __1, ref float __result)
     {
-        if (__1 == null || Runtime.Allow(__0, __1.def))
+        if (__1 == null || (Allows(__0, __1) && Runtime.Allow(__0, __1.def)))
             return true;
         __result = -1000f;
         return false;
@@ -129,26 +135,55 @@ internal static class PolicyGate
 [HarmonyPatch]
 internal static class ReservationGate
 {
-    static IEnumerable<MethodBase> TargetMethods()
+    internal static IEnumerable<MethodBase> Drivers(string method)
     {
-        yield return AccessTools.Method(typeof(JobDriver_Wear), "TryMakePreToilReservations");
-        yield return AccessTools.Method(typeof(JobDriver_ForceTargetWear), "TryMakePreToilReservations");
+        yield return AccessTools.Method(typeof(JobDriver_Wear), method);
+        yield return AccessTools.Method(typeof(JobDriver_ForceTargetWear), method);
+    }
+
+    static IEnumerable<MethodBase> TargetMethods() => Drivers("TryMakePreToilReservations");
+
+    internal static (Pawn wearer, Apparel item) Targets(JobDriver driver)
+    {
+        var job = driver.job;
+        return driver is JobDriver_ForceTargetWear
+            ? (job.targetA.Thing as Pawn, job.targetB.Thing as Apparel)
+            : (driver.pawn, job.targetA.Thing as Apparel);
     }
 
     static bool Prefix(JobDriver __instance, ref bool __result)
     {
         if (!Ready)
             return true;
-        var job = __instance.job;
-        bool other = __instance is JobDriver_ForceTargetWear;
-        var p = other ? job.targetA.Thing as Pawn : __instance.pawn;
-        var a = (other ? job.targetB : job.targetA).Thing as Apparel;
-        if (a == null || p == null || RuleFor(a.def) == null || !Human(p))
+        var (p, a) = Targets(__instance);
+        if (a == null || !Human(p))
             return true;
-        if (Runtime.Allow(p, a.def) && a.PawnCanWear(p, true) && EquipmentUtility.CanEquip(a, p))
+        if (!__instance.job.playerForced && !PolicyGate.Allows(p, a))
+        {
+            __result = false;
+            return false;
+        }
+        if (RuleFor(a.def) == null || (Runtime.Allow(p, a.def) && a.PawnCanWear(p, true) && EquipmentUtility.CanEquip(a, p)))
             return true;
         __result = false;
         return false;
+    }
+}
+
+// MakeNewToils runs on load as well as on job start. Stop an obsolete
+// automatic order before it can take gear or remove conflicting apparel.
+[HarmonyPatch]
+internal static class WearPolicyCheck
+{
+    static IEnumerable<MethodBase> TargetMethods() => ReservationGate.Drivers("MakeNewToils");
+
+    static void Postfix(JobDriver __instance)
+    {
+        if (__instance.job.playerForced)
+            return;
+        var (p, a) = ReservationGate.Targets(__instance);
+        if (a?.def != null && Keys.ContainsKey(a.def) && Human(p))
+            __instance.AddFailCondition(() => !PolicyGate.Allows(p, a));
     }
 }
 

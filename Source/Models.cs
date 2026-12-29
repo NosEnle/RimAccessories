@@ -11,7 +11,7 @@ using System.IO;
 using System.Runtime.CompilerServices;
 
 [assembly: InternalsVisibleTo("RimAccessoriesTests")]
-[assembly: System.Reflection.AssemblyVersion("0.1.6.0")]
+[assembly: System.Reflection.AssemblyVersion("0.1.7.0")]
 namespace RimAccessories;
 public sealed class SlotDef : Def
 {

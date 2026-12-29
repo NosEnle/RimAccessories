@@ -18,6 +18,8 @@ A setup letter arrives once when you first enter a new or existing game. The rem
 Click Stock to search current-map stockpiles, shelves, outfit stands and supported containers by item, defName or area. Filter by any covered region. Multi-region equipment appears once. The slot picker includes loose items. Withdraw gear from Magic Storage before wearing it.
 
 [h2]Choose what fits[/h2]
+Automatic wear follows the pawn’s current apparel policy, even with empty slots. You can still force wear manually, subject to slot, copy and race restrictions.
+
 Suggestions use item names, apparel layers and body coverage. Scan gear to see default recommendations in your current profile. Rescanning and applying suggestions preserve custom rules. Kiiro darts and throwing knives can be worn together with waist accessories without spending slots.
 
 Start with rings, bracelets, earrings, head accessories, neckwear, face accessories, belts, backpacks and shields. Each category starts with one slot. Add universal slots or tie them to body parts. Edit global amounts, copy them to a race and adjust that race independently.

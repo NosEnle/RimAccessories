@@ -8,6 +8,7 @@ using System.Collections.Generic;
 using System.Xml.Linq;
 using HarmonyLib;
 using Verse;
+using Verse.AI;
 using RimWorld;
 using RimAccessories;
 using static RimAccessories.Hub;
@@ -82,6 +83,95 @@ static class Checks
         a.def = d;
         a.thingIDNumber = id;
         return a;
+    }
+
+    // Isolate the game's stat calculation from map and renderer initialization.
+    static bool TestMaxHitPoints(ref int __result)
+    {
+        __result = 100;
+        return false;
+    }
+
+    static void CheckWearPolicy(Harmony h, Pawn wearer, ThingDef ring, ThingDef excluded, ThingDef unassigned)
+    {
+        var item = Item(ring, 101);
+        var other = Item(ring, 102);
+        var allowed = new ApparelPolicy();
+        var blocked = new ApparelPolicy();
+        Field(allowed.filter, "allowedDefs", new HashSet<ThingDef> { ring });
+        Check(PolicyGate.Allows(wearer, item), "no outfit tracker leaves original checks intact");
+        wearer.outfits = new Pawn_OutfitTracker(wearer);
+        void Switch(ApparelPolicy policy) => Field(wearer.outfits, "curApparelPolicy", policy);
+        Switch(blocked);
+        Check(PolicyGate.Allows(wearer, Item(excluded, 103)), "excluded clothing stays under vanilla control");
+        Check(JobGiver_OptimizeApparel.ApparelScoreGain(wearer, item, new()) < 0,
+            "disallowed ring rejected at scoring even with free slots");
+        var auto = new JobDriver_Wear { pawn = wearer, job = new Job { targetA = item } };
+        Check(!auto.TryMakePreToilReservations(false), "disallowed automatic order cannot reserve gear");
+        var helper = Blank<Pawn>();
+        var assisted = new JobDriver_ForceTargetWear { pawn = helper, job = new Job { targetA = wearer, targetB = item } };
+        Check(!assisted.TryMakePreToilReservations(false), "assisted automatic order checks recipient policy");
+
+        // Run the patched iterator factories without starting a map or moving the pawn.
+        List<Func<JobCondition>> Conditions(JobDriver driver)
+        {
+            AccessTools.Method(driver.GetType(), "MakeNewToils").Invoke(driver, null);
+            return (List<Func<JobCondition>>)AccessTools.Field(typeof(JobDriver), "globalFailConditions").GetValue(driver);
+        }
+        var manual = new JobDriver_Wear { pawn = wearer, job = new Job { targetA = item, playerForced = true } };
+        Check(Conditions(manual).Count == 0, "manual orders retain vanilla force-wear behavior");
+        var prefix = AccessTools.Method(typeof(ReservationGate), "Prefix");
+        bool DeferToVanilla(JobDriver driver) => (bool)prefix.Invoke(null, new object[] { driver, false });
+        var order = new JobDriver_Wear { pawn = wearer, job = new Job { targetA = Item(unassigned, 104) } };
+        Check(!DeferToVanilla(order), "unassigned scanned gear still respects the apparel policy");
+        order.job.playerForced = true;
+        Check(DeferToVanilla(order), "manual order passes the policy gate before reservation");
+        var rule = RuleFor(ring);
+        rule.Limit = 1;
+        Check(!DeferToVanilla(manual), "manual order still respects the copy limit");
+        rule.Limit = 0;
+        Switch(allowed);
+        var check = Conditions(auto).Single();
+        var checkAssisted = Conditions(assisted).Single();
+        Check(check() == JobCondition.Ongoing && checkAssisted() == JobCondition.Ongoing,
+            "allowed automatic orders can proceed");
+        Switch(blocked);
+        Check(check() == JobCondition.Incompletable && checkAssisted() == JobCondition.Incompletable,
+            "changing apparel policy stops in-flight automatic orders");
+        Switch(allowed);
+        var oldComps = ring.comps;
+        ring.comps = new() { new CompProperties(typeof(CompQuality)) };
+        void Quality(Apparel a, QualityCategory q)
+        {
+            var comp = Blank<CompQuality>();
+            Field(comp, "qualityInt", q);
+            Field(a, "compQuality", comp);
+        }
+        Quality(item, QualityCategory.Poor);
+        Quality(other, QualityCategory.Excellent);
+        Field(allowed.filter, "allowedQualities", new QualityRange(QualityCategory.Good, QualityCategory.Legendary));
+        Check(allowed.filter.Allows(ring) && check() == JobCondition.Incompletable && PolicyGate.Allows(wearer, other),
+            "same definition with different quality uses the actual item filter");
+        var getter = AccessTools.PropertyGetter(typeof(Thing), nameof(Thing.MaxHitPoints));
+        var stub = AccessTools.Method(typeof(Checks), nameof(TestMaxHitPoints));
+        h.Patch(getter, prefix: new HarmonyMethod(stub));
+        try
+        {
+            ring.useHitPoints = true;
+            Field(allowed.filter, "allowedQualities", QualityRange.All);
+            Field(allowed.filter, "allowedHitPointsPercents", new FloatRange(0.5f, 1f));
+            Field(item, "hitPointsInt", 49);
+            Field(other, "hitPointsInt", 50);
+            Check(check() == JobCondition.Incompletable && PolicyGate.Allows(wearer, other),
+                "vanilla durability range excludes 49 percent and accepts 50 percent");
+        }
+        finally
+        {
+            h.Unpatch(getter, stub);
+            ring.useHitPoints = false;
+        }
+        ring.comps = oldComps;
+        wearer.outfits = null;
     }
 
     [MethodImpl(MethodImplOptions.NoInlining)]
@@ -245,6 +335,7 @@ static class Checks
         Touch();
         Check(p.apparel.CanWearWithoutDroppingAnything(ring), "patched game allows replacement layering");
         Check(Api.Remaining(p, slot.Id) == 7, "API remaining");
+        CheckWearPolicy(h, p, ring, layered, wrist);
         rule.Limit = 3;
         Check(!state.Get(p).Fits(rule, Key(ring)), "copies");
         rule.Limit = 0;

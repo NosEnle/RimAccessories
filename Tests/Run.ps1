@@ -16,6 +16,9 @@ try {
     $ctor.Body=[Mono.Cecil.Cil.MethodBody]::new($ctor)
     $ctor.Body.GetILProcessor().Emit([Mono.Cecil.Cil.OpCodes]::Ret)
   }
+  # Keep the stat getter patchable from the actual ThingFilter.Allows method.
+  $maxHP=$asm.MainModule.GetType('Verse.Thing').Methods | Where-Object Name -eq 'get_MaxHitPoints'
+  $maxHP.NoInlining=$true
   $asm.Write("$bin\Assembly-CSharp.dll")
 } finally {$asm.Dispose();$resolver.Dispose()}
 '{"runtimeOptions":{"tfm":"net10.0","framework":{"name":"Microsoft.NETCore.App","version":"10.0.0"},"configProperties":{"System.Runtime.TieredCompilation":false}}}' |Set-Content -LiteralPath "$bin\RimAccessoriesTests.runtimeconfig.json" -Encoding ascii
